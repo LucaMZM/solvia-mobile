@@ -9,6 +9,7 @@
     "ios": "expo start --ios",
     "web": "expo start --web",
     "typecheck": "tsc --noEmit",
+    "test": "node --test scripts/recommendations.test.mjs",
     "assets:hero:sync": "node ./scripts/generate-weather-hero-registry.mjs",
     "assets:hero:check": "node ./scripts/check-weather-hero-assets.mjs"
   },
